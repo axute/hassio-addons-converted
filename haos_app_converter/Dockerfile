@@ -1,1 +1,1 @@
-FROM ghcr.io/axute/haos-app-converter:1.10.2
+FROM ghcr.io/axute/haos-app-converter:2.1.0
