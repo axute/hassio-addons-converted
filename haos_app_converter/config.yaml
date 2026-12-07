@@ -4,15 +4,11 @@ arch:
 backup: hot
 boot: auto
 description: 'Web-Converter zum Konvertieren von Docker-Images in Home Assistant Apps.'
-env_vars:
-  - key: HAOS_CONVERTER_BASHIO_VERSION
-    value: 0.17.5
-    editable: false
-  - key: CONVERTER_DATA_DIR
-    value: /addons
-    editable: false
+discovery:
+  - mcp
 environment:
   HAOS_CONVERTER_BASHIO_VERSION: 0.17.5
+  HAOS_CONVERTER_PM: apt
   CONVERTER_DATA_DIR: /addons
 ingress: true
 ingress_entry: /

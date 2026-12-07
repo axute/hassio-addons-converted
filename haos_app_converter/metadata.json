@@ -9,6 +9,7 @@
     "detected_pm": "apt",
     "has_startup_script": false,
     "original_cmd": "",
+    "original_entrypoint": "entrypoint.sh",
     "quirks": false,
     "security_rating": 7,
     "tmpfs": false,
