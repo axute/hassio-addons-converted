@@ -30,7 +30,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           
-          if [[ -n $(git status --porcelain haos_addon_converter/CHANGELOG.md) ]]; then
+          if [[ -n $(git status --porcelain haos_app_converter/CHANGELOG.md) ]]; then
             git add haos_app_converter/CHANGELOG.md
             git commit -m "docs: update CHANGELOG.md from main repository"
             git push
