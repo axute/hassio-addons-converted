@@ -1,5 +1,5 @@
 name: OCRmyPDFauto
-version: 1.0.6
+version: 1.0.7
 slug: ocrmypdfauto
 description: 'Old but good base: cmccambridge/ocrmypdf-auto'
 arch:
@@ -14,9 +14,9 @@ environment:
   USERMAP_UID: '0'
   USERMAP_GID: '0'
   OCR_CONFIG_DIR: /data
-  OCR_ARCHIVE_DIR: /share/ocrmypdfauto/archive
-  OCR_INPUT_DIR: /share/ocrmypdfauto/input
-  OCR_OUTPUT_DIR: /share/ocrmypdfauto/output
+  OCR_ARCHIVE_DIR: /share/ocrmypdf-auto/archive
+  OCR_INPUT_DIR: /share/ocrmypdf-auto/input
+  OCR_OUTPUT_DIR: /share/ocrmypdf-auto/output
 map:
   - type: share
     read_only: false
